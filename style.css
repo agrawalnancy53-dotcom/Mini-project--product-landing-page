@@ -1,0 +1,104 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Section */
+.header {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* Product Section */
+.product {
+    padding: 60px 20px;
+    background-color: white;
+}
+
+.product-content {
+    max-width: 1030px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.product img {
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Product Text */
+.product-text {
+    flex: 1;
+}
+
+.product-text h2 {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.product-text p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.product-text ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.product-text ul li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+/* Button */
+.btn {
+    padding: 12px 25px;
+    background-color: #4facfe;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #00c6ff;
+}
+
+/* Footer */
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+}
